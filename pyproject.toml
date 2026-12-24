@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "erasesub-mcp"
+version = "1.1.0"
+description = "Zero-dependency Python stdio MCP server and Agent Skill for EraseSub hardcoded video subtitle removal and 32+ language subtitle translation & burn-in."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+authors = [
+  { name = "EraseSub", email = "support@erasesub.com" }
+]
+keywords = [
+  "mcp", "model-context-protocol", "subtitle-removal", "subtitle-translation",
+  "video-localization", "short-drama", "srt", "video", "ai-agent", "erasesub"
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+]
+
+[project.urls]
+Homepage = "https://erasesub.com"
+Repository = "https://github.com/EraseSub/erasesub-mcp"
+Documentation = "https://erasesub.com/mcp"
+"API Docs" = "https://erasesub.com/api-docs/"
+
+[project.scripts]
+erasesub-mcp = "erasesub_mcp:main"
+
+[tool.setuptools]
+py-modules = ["erasesub_mcp"]
