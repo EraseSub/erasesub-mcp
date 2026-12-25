@@ -1,5 +1,7 @@
 # EraseSub MCP Server & Agent Skill
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-erasesub-erasesub-mcp-957c3b1c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-erasesub-erasesub-mcp-957c3b1c)
+
 Official zero-dependency Python stdio **Model Context Protocol (MCP)** server (`erasesub_mcp.py`, v1.1.0) and **Agent Skill** (`SKILL.md`) for **[EraseSub](https://erasesub.com)** — automated **hardcoded (burned-in) subtitle & editing text removal** AND **end-to-end Subtitle Translation & Drama Studio** (on-screen OCR + Voice ASR extraction, cross-episode rolling glossaries, 32+ language translation, styled single/bilingual MP4 burn-in, and UTF-8 SRT export).
 
 Works out of the box with **Claude Desktop**, **Claude Code**, **Cursor**, **Antigravity**, **Windsurf**, and any stdio MCP client — **Python 3.10+ stdlib only, zero `pip install` required**.
